@@ -1,48 +1,48 @@
 # Backupator2022
 
-Backupator2022 es una aplicación de escritorio para Windows escrita en C# con Windows Forms.
+Backupator2022 is a Windows desktop application written in C# with Windows Forms.
 
-El proyecto se encuentra en una etapa inicial: actualmente contiene la estructura base de una solución .NET Framework 4.7.2, pero todavía no tiene implementada la funcionalidad de respaldo.
+The project is in an early stage. It currently contains the basic structure of a .NET Framework 4.7.2 solution, but backup functionality has not yet been implemented.
 
-## Estado del proyecto
+## Project status
 
-- Plataforma: Windows
-- Interfaz: Windows Forms
-- Lenguaje: C#
+- Platform: Windows
+- User interface: Windows Forms
+- Language: C#
 - Framework: .NET Framework 4.7.2
-- IDE recomendado: Visual Studio 2022
+- Recommended IDE: Visual Studio 2022
 
-## Requisitos
+## Requirements
 
 - Windows
 - Visual Studio 2022
-- Carga de trabajo **Desarrollo de escritorio de .NET** con compatibilidad con .NET Framework 4.7.2
+- The **.NET desktop development** workload with the .NET Framework 4.7.2 targeting pack
 
-## Abrir y ejecutar
+## Open and run
 
-1. Abre `Backupator2022.sln` con Visual Studio.
-2. Selecciona la configuración `Debug`.
-3. Ejecuta el proyecto `Backupator2022`.
+1. Open `Backupator2022.sln` in Visual Studio.
+2. Select the `Debug` configuration.
+3. Run the `Backupator2022` project.
 
-También puedes compilarlo desde una Developer Command Prompt con:
+You can also build it from a Developer Command Prompt:
 
 ```powershell
 msbuild Backupator2022.sln /p:Configuration=Debug
 ```
 
-## Compilar una versión
+## Build a release
 
 ```powershell
 msbuild Backupator2022.sln /p:Configuration=Release
 ```
 
-El ejecutable generado se ubicará en:
+The generated executable will be located at:
 
 ```text
 Backupator2022\bin\Release\Backupator2022.exe
 ```
 
-## Licencia
+## License
 
-Este proyecto se distribuye bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE) para ver los términos completos.
+This project is distributed under the MIT License. See [LICENSE](LICENSE) for the full terms.
 
